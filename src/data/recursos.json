@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-09-29",
+  "actualizado": "2026-12-17",
   "recursos": [
     {
       "titulo": "AISafety.com",
@@ -30,6 +30,22 @@
       ],
       "enlace": "https://aisafety.info",
       "idioma": "en"
+    },
+    {
+      "titulo": "Organizaciones de gobernanza de IA en Brasil (RevenueBase)",
+      "tipo": "Directorio",
+      "area": "Gobernanza",
+      "formato": "En línea",
+      "duracion": "Referencia permanente",
+      "resumen": "Listado de organizaciones de investigación en gobernanza de IA con sede en Brasil. Muestra las 21 más grandes de un conjunto de 109 coincidencias, con São Paulo como principal polo.",
+      "etiquetas": [
+        "Brasil",
+        "gobernanza",
+        "directorio"
+      ],
+      "enlace": "https://revenuebase.ai/companies/ai-governance-research-organizations/brazil",
+      "idioma": "en",
+      "latam": true
     },
     {
       "titulo": "AI Alignment Forum",
